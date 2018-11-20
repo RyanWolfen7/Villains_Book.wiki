@@ -6,5 +6,6 @@
 * Deployed on Heroku
 * Setup Travis (decided to delete Factory Girl)
 * Added date created to posts
+* Posts appear in reverse chronological order
 * Added line breaks to posts
 * Created a sign-in page
