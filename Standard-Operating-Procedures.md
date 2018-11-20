@@ -1,4 +1,4 @@
-**Standard Operating Procedure for Reviewing Code**
+**SOP for Reviewing Code**
 
 1. Spot check code on GitHub:
      - Kick-back if there are any obvious errors
